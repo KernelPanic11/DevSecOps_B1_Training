@@ -1,0 +1,56 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+}
+
+.cartes {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.carte {
+  width: 250px;
+  max-width: 100%; /* la carte ne dépasse jamais la largeur de l'écran */
+  padding: 10px;
+  background-color: white;
+  border: 4px solid #333;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease; /* animation fluide au survol */
+}
+
+/* Effet au survol */
+.carte:hover {
+  transform: scale(1.05);
+}
+
+.feu {
+  border-color: #e74c3c;
+}
+
+.eau {
+  border-color: #3498db;
+}
+
+.plante {
+  border-color: #2ecc71;
+}
+
+/* Carte légendaire : dégradé à la place du fond blanc */
+.legendaire {
+  background: linear-gradient(135deg, #f7d774, #e67e22, #f1c40f);
+  border-color: #b9770e;
+}
+
+#dragon {
+  background-color: #fdecea;
+}
+
+img {
+  display: block;
+  margin: auto;
+  max-width: 100%; /* l'image s'adapte à la carte */
+  height: auto;    /* conserve les proportions */
+}
